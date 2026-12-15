@@ -52,6 +52,6 @@ Przemienniki cyfrowe (DMR, C4FM, D-STAR) – przez CAT tylko nasłuch na wyjści
 *Łączności z formularza przez ten przemiennik* – zapisane łączności dostają **PROP_MODE=RPT** i „via ZNAK”
 w uwagach.
 
-**Dwuklik** w przemiennik na liście ustawia go od razu w radiu (jak *Ustaw do pracy*); prawy klik – menu.
+**Dwuklik** w przemiennik na liście albo w jego pinezkę na mapie ustawia go od razu w radiu (jak *Ustaw do pracy*); prawy klik na liście – menu.
 
 Przy kilku radiach przemiennik trafia do radia z tym pasmem (np. 70 cm – IC-706, nie FT-710), tak jak przy strojeniu.

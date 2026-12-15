@@ -3,7 +3,7 @@
 QSO Studio to dziennik łączności i stanowisko pracy krótkofalowca dla macOS 13+ (Apple Silicon). Łączy dziennik, sterowanie
 radiem przez CAT, DX Cluster, POTA, emisje cyfrowe i narzędzia stacji w jednym oknie.
 
-Aktualna wersja: **0.9.27 (beta)** – zmiany w [CHANGELOG](../blob/main/CHANGELOG.md).
+Aktualna wersja: **0.9.28 (beta)** – zmiany w [CHANGELOG](../blob/main/CHANGELOG.md).
 
 ## Od czego zacząć
 1. [[Instalacja]]

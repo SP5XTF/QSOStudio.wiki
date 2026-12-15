@@ -63,7 +63,7 @@ Konfiguracja → *CW – kluczowanie*:
 
 Panel CW ma dekoder z widmem (automatyczne wykrywanie tonu, opcjonalnie – domyślnie wyłączony – model językowy
 rozstrzygający niejednoznaczne znaki), APF, makra i prędkość. Dla FT-710 przyciski *Sprawdź radio* i *Popraw ustawienia*
-ustawiają menu radia.
+ustawiają menu radia. W Iconach *Sprawdź radio* odczytuje BK-IN (semi / full), a *Popraw ustawienia* włącza semi BK-IN.
 
 ## RTTY, PSK31/63
 Dekodowanie i nadawanie z dźwięku USB: RTTY 45,45 / 50 / 75 Bd, PSK31 i PSK63. Makra, wpis łączności

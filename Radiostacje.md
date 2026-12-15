@@ -15,7 +15,7 @@ gdy radio jest wyłączone.
 
 | Protokół | Modele z gotowymi ustawieniami |
 |---|---|
-| **Yaesu** (CAT tekstowy) | FT-710 ✓, FTX-1 (Field 10 W / Optima SPA-1 100 W), FTDX10, FTDX101D/MP, FT-991/991A, FT-891, FTDX3000/5000, FTDX1200, FT-2000, FT-950, FT-450D |
+| **Yaesu** (CAT tekstowy) | FT-710 ✓, FTX-1 (Field i Optima – SPA-1 rozpoznawany samoczynnie), FTDX10, FTDX101D/MP, FT-991/991A, FT-891, FTDX3000/5000, FTDX1200, FT-2000, FT-950, FT-450D |
 | **Yaesu** (CAT binarny) | FT-817/818, FT-857/857D, FT-897/897D |
 | **Kenwood** | TS-590S/SG, TS-890S, TS-990S, TS-480, TS-2000; emulacja TS-480: QRP Labs QDX/QCX/QMX, (tr)uSDX |
 | **Elecraft** | K2, K3/K3S, K4, KX3/KX2 |
@@ -141,6 +141,8 @@ sterują **aktywnym radiem** QSO Studio (dowolny model), a port szeregowy trzyma
 - Nie uruchamiaj jednocześnie rigctld ani CAT Share w FT710Control na tym samym porcie.
 
 ### Yaesu FTX-1
+Jeden model dla obu wersji: **Field** (sama głowica, do 10 W) i **Optima** (głowica + wzmacniacz SPA-1: 100 W
+i skrzynka antenowa). Program rozpoznaje SPA-1 po odpowiedzi radia i dopiero wtedy obsługuje tuner i *Strój*.
 Radio daje przez USB dwa porty: **CAT-1 (Enhanced COM)** – wybierz go jako port CAT (38400 bps, menu *CAT-1 RATE*),
 oraz CAT-2 (Standard COM) – do PTT / klucza CW linią DTR / RTS (*PTT przez* → osobny port). CAT działa od firmware
 MAIN 1.08. Dźwięk: kodek USB radia (w macOS zwykle „USB Audio Device”) jako *Z radia* i *Do radia*; przy ciszy

@@ -15,7 +15,7 @@ Panel **Narzędzia → Satelity** (na dole okna albo w osobnym oknie). Do oblicz
   najwyższa elewacja (zielona od 45°, żółta od 20°) i odliczanie. Filtr najniższej elewacji przelotu.
 - **Satelity** – wszystkie satelity z wyszukiwaniem; gwiazdka dodaje do ulubionych (lista przelotów),
   zielona liczba – satelita jest teraz nad horyzontem, ⇅ – ma przemiennik lub transponder.
-- **Mapa** – ślad satelity (45 min wstecz, 100 min naprzód), koło zasięgu (stamtąd satelita jest nad horyzontem),
+- **Mapa** – ślad satelity (45 min wstecz, 100 min naprzód), koło zasięgu (stamtąd satelita jest nad horyzontem) i wewnętrzny, przerywany okrąg – satelita co najmniej 10° nad horyzontem (praktyczny zasięg łączności),
   położenie na żywo, Twoja stacja, Słońce i noc. Dwa widoki:
   - **Mapa świata** (domyślnie) – cała Ziemia naraz, podkład powtarzany w poziomie, ślad przechodzi przez
     południk 180° bez przerw. Przybliżanie: + / − / ⟲ (cała Ziemia), kółko myszy, szczypanie; przesuwanie –
