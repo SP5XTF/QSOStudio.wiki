@@ -54,6 +54,18 @@ Hasła są w pęku kluczy macOS.
 **Dziennik → Potwierdzenia QSL…** pobiera potwierdzenia LoTW, eQSL i QRZ. Można włączyć automatyczne pobieranie
 raz dziennie z powiadomieniem o nowych potwierdzeniach. Potwierdzenia zapisują się w polach ADIF łączności.
 
+## Druk QSL i etykiet
+Papierowe QSL: w dzienniku zaznacz łączności i z menu (prawy przycisk) wybierz **Do kolejki QSL (papier)**
+(`QSL_SENT=R`). Panel **Druk QSL** (grupa *Dziennik*) pokazuje kolejkę (albo niewysłane od wybranej daty) i podgląd PDF.
+- Formaty: etykiety Avery A4 (L7160, L7159, L7161, L7163, L7165), Avery 5160 (Letter), rolka Brother DK-11208,
+  karta QSL 14 × 9 cm (jedna na stronę albo 3 na A4 do przycięcia).
+- Łączności z tą samą stacją (i tym samym managerem `QSL_VIA`) trafiają na jedną kartę / etykietę – do ustawionej liczby.
+- *Start od pozycji* – druk od pierwszej wolnej etykiety na zaczętym arkuszu.
+- „PSE QSL” albo „TNX QSL” (gdy karta od stacji już przyszła), komunikat (np. TNX QSO 73), na karcie dane stacji
+  z profilu, tabela łączności i opcjonalnie obraz w tle.
+- *Drukuj…* (skala 100%), *Zapisz PDF…*, a po udanym druku **Oznacz jako wysłane** – `QSL_SENT=Y`, `QSLSDATE`,
+  `QSL_SENT_VIA` (biuro, direct, manager).
+
 ## Dyplomy, statystyki, mapa
 - **Dyplomy**: DXCC, WAZ, WPX, VUCC, IOTA, POTA, SOTA, WWFF, PGA, z eksportem CSV.
   POTA, SOTA, WWFF i PGA liczone są z dziennika, pozostałe z potwierdzeniami.

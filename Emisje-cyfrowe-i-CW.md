@@ -50,6 +50,12 @@ więc własny sygnał jest dużo jaśniejszy i szerszy niż cudze. Na wodospadzi
 ALC: przy nadawaniu FT8 wskaźnik ALC powinien stać na zero – jeśli się rusza, zmniejsz *Poziom TX* (albo poziom
 USB w menu radia), bo przesterowanie poszerza sygnał w eterze.
 
+**Poziom TX i ALC w RTTY, PSK i SSTV** – w panelu nadawania każdej z tych emisji jest ten sam suwak *Poziom TX*
+w dB (0 … -20 dB, kółko myszy co 0,5 dB) i wskaźnik ALC radia. Zasada jak przy FT8: ALC ma prawie nie wychylać.
+
+**CW: moc i ALC** – CW kluczuje radio, więc zamiast poziomu dźwięku panel nadawania CW ma suwak **Moc** (W, ustawiana
+przez CAT) i wskaźnik ALC.
+
 Jeśli wolisz WSJT-X, QSO Studio odbiera z niego łączności przez UDP (port 2237) – patrz [[Dziennik i serwisy]].
 
 ## CW
@@ -72,6 +78,15 @@ z panelu emisji.
 ## SSTV
 Odbiór i nadawanie obrazów w trybach Martin, Scottie, Robot 36 i PD. Odebrane obrazy zapisują się w
 *Obrazy / QSO Studio SSTV*.
+
+## Klucznik głosowy (DVK)
+Panel **Klucznik głosowy** (grupa *Emisje*): sześć pamięci z komunikatami głosowymi (CQ, raport, TU/QRZ…).
+- Nagrywanie (●) z mikrofonu wybranego w zakładce AUDIO (*Mikrofon (TX)*), do 60 s; ▶ w Macu – odsłuch bez nadawania.
+- **Nadaj** (⌥1…⌥6): PTT przez CAT i dźwięk do *Do radia (TX)*; ↻ – powtarzanie (CQ) z ustawioną przerwą;
+  **Stop** albo Esc kończy. Wymaga zgody TX na pasku radia.
+- *Poziom TX* w dB i wskaźnik ALC – ALC przy szczytach mowy ma tylko lekko wychylać. *Podsłuch* – komunikat słychać też w Macu.
+- W radiu źródłem modulacji SSB musi być wejście USB / tylne (np. Yaesu `SSB MOD SOURCE = REAR`, Icom `DATA OFF MOD = USB`).
+- Nazwę pamięci zmienia dwuklik; pliki są w `~/Library/Application Support/QSO Studio/DVK`.
 
 ## GridTracker i JTAlert
 QSO Studio może udawać dla innych programów WSJT-X – wysyła komunikaty UDP w jego formacie.

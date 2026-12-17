@@ -6,7 +6,7 @@
 - [[Radiostacje]]
 - [[Okno główne]]
 - [[Dziennik i serwisy]]
-- [[Spoty DX Cluster i POTA]]
+- [[Spoty DX Cluster i POTA]] (SOTA, WWFF, ON4KST)
 - [[Emisje cyfrowe i CW]]
 - [[Satelity]]
 - [[QO-100]]

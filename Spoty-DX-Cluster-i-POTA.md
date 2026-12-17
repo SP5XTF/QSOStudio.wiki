@@ -31,6 +31,24 @@ wpisuje znak i numer parku – zapisana łączność ma pola `SIG=POTA`, `SIG_IN
 Pasma wybiera się kafelkami jak w DX Cluster – kilka naraz (np. 20–6 m); przy paśmie liczba spotów. Strzałki ↑↓
 na liście od razu stroją radio.
 
+## SOTA i WWFF
+Zakładka **POTA / SOTA / WWFF** pokazuje oprócz parków POTA także spoty **szczytów SOTA** (SOTAwatch) i **obszarów
+WWFF** (Spotline) z ostatniej godziny – przełączniki *SOTA* i *WWFF* pod filtrami. Kolumna *Typ* mówi, z którego programu
+jest spot; filtr *Źródło* zawęża listę do jednego programu, a *Program* do kraju / stowarzyszenia (SP, SPFF, SP/BZ…).
+Kliknięcie stroi radio i wpisuje znak do formularza, a numer zapisuje się w łączności:
+POTA – `SIG=POTA`, `POTA_REF`; SOTA – `SOTA_REF`; WWFF – `SIG=WWFF`, `WWFF_REF`.
+„Nowy” (fioletowy numer) liczony jest z dziennika dla każdego z programów. Spoty SOTA/WWFF są też na bandmapie i w alertach.
+
+## Czat ON4KST
+Panel **Czat ON4KST** (grupa *Spoty*) – czat UKF i mikrofalowy (www.on4kst.org). Wybierz pokój (50/70 MHz,
+144/432 MHz, mikrofale, EME…), wpisz znak i hasło konta ON4KST (hasło trafia do pęku kluczy) i *Połącz*.
+Lokator z profilu stacji jest wysyłany na czat (`/set qra`).
+- Wiadomości z Twoim znakiem są czerwone; przy nich dźwięk alertów i powiadomienie macOS (*Dźwięk przy moim znaku*).
+- Lista stacji z lokatorem, odległością i azymutem (sortowanie po odległości); szary znak – stacja nieobecna.
+- Dwuklik w stację – wiadomość tylko do niej (`/cq ZNAK`); prawy przycisk – znak do formularza dziennika
+  albo obrót anteny na azymut stacji (gdy rotor jest połączony).
+- Tekst zaczynający się od `/` idzie jako polecenie serwera (np. `/sh us`).
+
 ## Bandmapa
 Menu **Spoty → Bandmapa**. Pionowa skala pasma, na którym jest radio, z kolorowym planem pasma (uproszczony
 IARU Region 1: CW, emisje cyfrowe, fonia, FM, beacony, satelity), czerwoną linią częstotliwości radia i spotami
