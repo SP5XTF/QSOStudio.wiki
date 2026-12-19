@@ -62,7 +62,7 @@ xcrun notarytool store-credentials qsostudio --apple-id <e-mail> --team-id <TEAM
 SIGN_ID="Developer ID Application: Imię Nazwisko (TEAMID)" NOTARY_PROFILE=qsostudio ./build_app.sh --dmg
 ```
 
-Na GitHubie DMG buduje się sam (Actions → *DMG*) po wypchnięciu znacznika, np. `git tag v0.9.29 && git push --tags`,
+Na GitHubie DMG buduje się sam (Actions → *DMG*) po wypchnięciu znacznika, np. `git tag v0.9.30 && git push --tags`,
 i trafia jako plik do szkicu wydania w *Releases*.
 
 Przy `swift run` i w Xcode program szuka Hamlib w `vendor/hamlib` (najpierw `bash scripts/build_hamlib.sh`)

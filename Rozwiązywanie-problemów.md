@@ -3,6 +3,21 @@
 Przy każdym problemie z radiem zacznij od **Radio → Dziennik CAT**: po połączeniu widać tam wysłane komendy
 i pierwsze 30 odpowiedzi radia.
 
+## Jak zgłosić problem (raport dla testerów)
+**Pomoc → Raport dla testerów…** tworzy jedną paczkę ZIP do wysłania autorowi (e-mail, WhatsApp albo zgłoszenie
+w [Issues](https://github.com/SP5XTF/QSOStudio/issues)):
+1. Wpisz w *Co się stało?*, co robiłeś, czego się spodziewałeś i co się stało zamiast tego – najlepiej z przybliżoną godziną.
+2. Zostaw zaznaczone *Raporty awarii* (przy zamknięciu się programu) i *Zrzut okna*.
+3. **Zapisz raport…** – plik trafi domyślnie na Biurko.
+
+W paczce są: opis, dane środowiska (wersja programu, macOS, model Maca, radiostacje i porty, urządzenia audio,
+stan modułów), dziennik programu, dziennik CAT, komunikaty Hamlib i raporty awarii macOS z ostatnich 7 dni.
+Lista plików jest widoczna przed zapisem. **Hasła, tokeny i klucze są maskowane**, a dziennik łączności nie jest dołączany.
+
+Dzienniki są w `~/Library/Logs/QSO Studio` (*Pomoc → Pokaż dzienniki programu*): `qsostudio.log` – zdarzenia
+programu (radio, PTT, audio, emisje, klaster, czat, rotor, QO-100, wysyłka do serwisów), `cat.log` – komunikacja
+z radiem, `hamlib.log` – komunikaty wbudowanego Hamlib. Starsze wpisy są usuwane same (kilka MB łącznie).
+
 ## Radio się nie łączy
 | Objaw | Co sprawdzić |
 |---|---|
