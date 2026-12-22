@@ -25,7 +25,7 @@ W radiu ustaw źródło modulacji dla trybów DATA na **USB** (Yaesu: DATA MOD S
 - Wodospad: **lewy przycisk** – częstotliwość odbioru, **prawy przycisk** albo **Shift+klik** – nadawania.
 - Kolumna aktywności pasma i kolumna częstotliwości odbioru, wyróżnianie komunikatów jak w WSJT-X
   (nowy kraj, już w dzienniku na tym paśmie…), *Tylko CQ i do mnie*.
-- Nadawanie: Tx1–Tx6, *Generuj*, auto-sekwencja, *Poziom TX* (ustaw tak, żeby ALC prawie nie wychylało).
+- Nadawanie: Tx1–Tx6, *Generuj*, auto-sekwencja, *Poziom TX* (ustaw tak, żeby ALC prawie nie wychylało; zapamiętywany osobno dla każdego radia i pasma, jak w WSJT-X – nazwa pasma jest obok suwaka).
   Obok suwaka **wskaźnik ALC** radia (odczyt przez CAT w trakcie nadawania: Yaesu, Icom, Hamlib, Kenwood) –
   zielony poniżej kreski to dobre wysterowanie, żółty/czerwony: zmniejsz *Poziom TX*. Po nadawaniu zostaje
   ostatnia wartość (przygaszona) – przydatne przy pracy zdalnej.

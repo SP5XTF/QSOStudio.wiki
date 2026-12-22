@@ -23,7 +23,7 @@
    ```
 
 ### Aktualizacje
-Program sam sprawdza (po starcie, raz na dobę), czy na GitHubie jest nowsze wydanie, i proponuje pobranie DMG.
+Program sam sprawdza (przy każdym starcie i co 24 h, gdy jest otwarty), czy na GitHubie jest nowsze wydanie, i proponuje pobranie DMG.
 Ręcznie: menu *QSO Studio → Sprawdź aktualizacje…*. Aktualizacja = przeciągnięcie nowej wersji do *Aplikacji*
 z zastąpieniem starej; dziennik i ustawienia zostają.
 
@@ -62,7 +62,7 @@ xcrun notarytool store-credentials qsostudio --apple-id <e-mail> --team-id <TEAM
 SIGN_ID="Developer ID Application: Imię Nazwisko (TEAMID)" NOTARY_PROFILE=qsostudio ./build_app.sh --dmg
 ```
 
-Na GitHubie DMG buduje się sam (Actions → *DMG*) po wypchnięciu znacznika, np. `git tag v1.0.1 && git push --tags`,
+Na GitHubie DMG buduje się sam (Actions → *DMG*) po wypchnięciu znacznika, np. `git tag v1.0.2 && git push --tags`,
 i trafia jako plik do szkicu wydania w *Releases*.
 
 Przy `swift run` i w Xcode program szuka Hamlib w `vendor/hamlib` (najpierw `bash scripts/build_hamlib.sh`)
