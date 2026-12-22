@@ -1,4 +1,4 @@
-**QSO Studio**
+**QSO Studio · Polski**
 
 - [[Strona główna|Home]]
 - [[Instalacja]]
@@ -17,3 +17,23 @@
 - [[Skróty klawiszowe]]
 - [[Przeniesienie z FT710Control]]
 - [[Rozwiązywanie problemów]]
+
+**QSO Studio · English**
+
+- [[Home|English]]
+- [[Installation]]
+- [[First launch]]
+- [[Radios]]
+- [[Main window]]
+- [[Log and services]]
+- [[Spots DX Cluster and POTA]] (SOTA, WWFF, ON4KST)
+- [[Digital modes and CW]]
+- [[Satellites]]
+- [[QO-100|QO-100-transponder]]
+- [[Repeaters]]
+- [[Contests]]
+- [[Tools]]
+- [[Transmitting and safety]]
+- [[Keyboard shortcuts]]
+- [[Migrating from FT710Control]]
+- [[Troubleshooting]]

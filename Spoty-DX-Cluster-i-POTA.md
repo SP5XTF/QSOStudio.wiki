@@ -33,8 +33,8 @@ na liście od razu stroją radio.
 
 ## SOTA i WWFF
 Zakładka **POTA / SOTA / WWFF** pokazuje oprócz parków POTA także spoty **szczytów SOTA** (SOTAwatch) i **obszarów
-WWFF** (Spotline) z ostatniej godziny – przełączniki *SOTA* i *WWFF* pod filtrami. Kolumna *Typ* mówi, z którego programu
-jest spot; filtr *Źródło* zawęża listę do jednego programu, a *Program* do kraju / stowarzyszenia (SP, SPFF, SP/BZ…).
+WWFF** (Spotline) z ostatniej godziny – przełączniki *SOTA* i *WWFF* pod filtrami. Program (POTA / SOTA / WWFF) jest kolorowym
+oznaczeniem przy numerze; filtr *Źródło* zawęża listę do jednego programu, a *Program* do kraju / stowarzyszenia (SP, SPFF, SP/BZ…).
 Kliknięcie stroi radio i wpisuje znak do formularza, a numer zapisuje się w łączności:
 POTA – `SIG=POTA`, `POTA_REF`; SOTA – `SOTA_REF`; WWFF – `SIG=WWFF`, `WWFF_REF`.
 „Nowy” (fioletowy numer) liczony jest z dziennika dla każdego z programów. Spoty SOTA/WWFF są też na bandmapie i w alertach.

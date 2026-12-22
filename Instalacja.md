@@ -81,7 +81,8 @@ macOS zapyta o:
 - **Mikrofon** – odczyt dźwięku z radia przez USB (odsłuch, widmo, FT8, CW, RTTY, PSK, SSTV).
 - **Sieć lokalną** – Hamlib `rigctld` i odbiór łączności z WSJT-X/JTDX.
 - **Powiadomienia** – alerty DX Cluster i POTA (opcjonalnie).
-- **Pęk kluczy** – przy pierwszym odczycie haseł przeniesionych z MacLoggera/FT710Control.
+- **Pęk kluczy** – przy pierwszym odczycie haseł, także przeniesionych z MacLoggera/FT710Control. Po każdej
+  aktualizacji macOS może zapytać ponownie – kliknij **Zawsze pozwalaj**.
 
 ## Aktualizacja
 ```sh

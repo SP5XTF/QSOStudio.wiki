@@ -60,6 +60,9 @@ z ustawieniami podobnego modelu.
 
 Jeśli radio odpowiada z innego adresu niż w profilu, **Dziennik CAT** pokaże komunikat z właściwym adresem.
 
+Icomy bez wbudowanego tunera (IC-9700, IC-705, IC-905) odrzucają pytanie o tuner (`1C 01`); po pierwszej odmowie
+program przestaje pytać o tuner.
+
 ## Hamlib wbudowany
 Dla radia spoza listy wybierz *Dodaj radio → Dowolne radio przez wbudowany Hamlib*:
 1. Wpisz w wyszukiwarkę nazwę albo numer modelu (np. `IC-7851`, `FT-847`, `TS-850`) i zaznacz go na liście.
@@ -128,8 +131,12 @@ Jak to działa:
 - **Przycisk pasma**, **spot** z klastra/POTA/bandmapy albo **wpisana częstotliwość** na pasmo innego radia
   przełącza aktywne radio samo, bez rozłączania – np. kliknięcie spotu na 2 m przy pracy na FT-710 przełącza na IC-706
   i stroi je na spot.
+- Radio w tle, które od razu zamyka połączenie (np. przez `rigctld` przy wyłączonym radiu), jest ponawiane coraz
+  rzadziej, do raz na 2 minuty.
 - *Rozłącz* rozłącza wszystkie radia; *Połącz* łączy aktywne, a pozostałe dołączają w tle po kilku sekundach.
 - Przy kilku radiach na jednym porcie (dwa profile tego samego radia) połączone jest tylko aktywne.
+- *Poziom TX* w FT8/FT4 jest zapamiętywany osobno dla każdego radia i pasma – dwa radia KF na różnych antenach mają
+  własne ustawienia.
 
 ## CAT Share (WSJT-X, JTDX, logi)
 Konfiguracja → **CAT Share** – jak w FT710Control: serwer zgodny z Hamlib rigctld na 127.0.0.1:4532. Inne programy

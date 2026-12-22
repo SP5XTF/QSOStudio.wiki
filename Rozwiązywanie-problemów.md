@@ -11,12 +11,15 @@ w [Issues](https://github.com/SP5XTF/QSOStudio/issues)):
 3. **Zapisz raport…** – plik trafi domyślnie na Biurko.
 
 W paczce są: opis, dane środowiska (wersja programu, macOS, model Maca, radiostacje i porty, urządzenia audio,
-stan modułów), dziennik programu, dziennik CAT, komunikaty Hamlib i raporty awarii macOS z ostatnich 7 dni.
+stan modułów), dziennik programu, dziennik CAT, komunikaty Hamlib, raporty awarii macOS z ostatnich 7 dni i zrzuty zawieszeń.
 Lista plików jest widoczna przed zapisem. **Hasła, tokeny i klucze są maskowane**, a dziennik łączności nie jest dołączany.
 
 Dzienniki są w `~/Library/Logs/QSO Studio` (*Pomoc → Pokaż dzienniki programu*): `qsostudio.log` – zdarzenia
 programu (radio, PTT, audio, emisje, klaster, czat, rotor, QO-100, wysyłka do serwisów), `cat.log` – komunikacja
-z radiem, `hamlib.log` – komunikaty wbudowanego Hamlib. Starsze wpisy są usuwane same (kilka MB łącznie).
+z radiem, `hamlib.log` – komunikaty wbudowanego Hamlib, `zawieszenie-<czas>.txt` – zrzut tego, co program robił, gdy jego okno
+nie odpowiadało dłużej niż 5 sekund. Starsze wpisy są usuwane same (kilka MB łącznie).
+
+Gdy program się zawiesi, odczekaj ok. 10 sekund przed wymuszeniem zamknięcia – strażnik zdąży zapisać zrzut.
 
 ## Radio się nie łączy
 | Objaw | Co sprawdzić |
@@ -68,6 +71,10 @@ Program pobiera bazę sam (wymaga internetu). Kliknij *Pobierz bazę krajów* w 
 - Zaznaczone **Odblokuj TX**?
 - Emisje cyfrowe: w radiu źródło modulacji DATA = USB, poziom wejścia USB, w programie *Poziom TX*.
 - PTT klawiszem: spacja nie działa w polu tekstowym – kliknij tabelę dziennika albo użyj klawisza F.
+
+## Program się zawiesza albo zwalnia
+- Jeśli po aktualizacji macOS pyta o dostęp do pęku kluczy, kliknij **Zawsze pozwalaj** – program czyta hasła przy starcie.
+- Wyślij raport dla testerów: w dzienniku programu są wpisy „[Zawieszenie]”, a zrzuty pokazują, gdzie program stał.
 
 ## Okno nie mieści się na ekranie
 Schowaj dolny panel (dwuklik na uchwycie albo *Panel* na pasku narzędzi) albo kartę stacji. Panel zajmuje

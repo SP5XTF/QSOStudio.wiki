@@ -15,13 +15,12 @@
 ## Menu (pasek boczny)
 | Sekcja | Pozycje |
 |---|---|
-| Dziennik | Dziennik, Dodaj QSO, Zawody, Statystyki, Mapa łączności, Dyplomy, Potwierdzenia QSL, Usługi online |
+| Dziennik | Dziennik, Dodaj QSO, Zawody, Statystyki, Mapa łączności, Dyplomy, Potwierdzenia QSL, Druk QSL, Usługi online |
 | Plik | Import / eksport ADIF, kopia teraz, przywracanie z kopii |
-| Spoty | DX Cluster, POTA, Alerty |
-| Emisje | FT8/FT4, CW, RTTY, PSK31/63, SSTV |
-| Narzędzia | Skop RF (wodospad radia), Satelity, Propagacja, Jak mnie słychać, Pomiar SWR anteny, Widmo audio |
-| Radio | Radiostacje, Audio, Widmo audio, Dziennik CAT |
-| Ustawienia | Profil stacji, Konfiguracja |
+| Spoty | DX Cluster, POTA / SOTA / WWFF, Bandmapa, Czat ON4KST, Alerty |
+| Emisje | FT8/FT4, CW, RTTY, PSK31/63, SSTV, Klucznik głosowy |
+| Narzędzia | Skop RF (wodospad radia), Satelity, QO-100, Przemienniki, Rotor, Propagacja, Jak mnie słychać, Pomiar SWR anteny, Widmo audio |
+| Ustawienia | Profil stacji, Radiostacje, Audio, Dziennik CAT, Konfiguracja |
 
 Pozycje działają na trzy sposoby: **panel** otwiera się na dole okna (np. DX Cluster, FT8), **polecenie
 dziennika** otwiera arkusz (np. Statystyki, Import ADIF), **okno** otwiera się osobno (np. Radiostacje, Pomiar SWR).

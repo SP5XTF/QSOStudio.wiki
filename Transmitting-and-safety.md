@@ -1,20 +1,32 @@
 # Transmitting and safety
 
-*[Wersja polska](PL-Nadawanie-i-bezpieczenstwo)*
+QSO Studio transmits only when you allow it.
 
-Transmitting from the app is deliberately protected – all controls are in the block at the bottom of the right column.
+## Enable TX
+The TX panel next to the meter. After the program starts, this permission is always **off**. Without it PTT,
+FT8/FT4, CW, RTTY, PSK, SSTV transmitting and the SWR sweep do not work.
 
-- **Enable TX** – without this consent PTT, TUNE and messages are inactive. Turning it off always ends transmission.
-- **Time limit** (1 / 3 / 5 min) – on the RX/TX tile next to the meters: “TX limit: 3 min” while receiving, and while transmitting the time and the limit, e.g. “0:42 / 3:00” (the last 30 s in orange). When it expires the app sends TX0 itself and locks PTT until the button is released. It covers PTT from the app, radio memory messages and TUNE (not the hand microphone at the radio).
-- **PTT** – transmits only while the button is held with the mouse.
-- **TUNE** – ON/OFF switches the tuner, the TUNE button starts tuning (the radio transmits a carrier).
-- **Messages** (CQ, Call, …) – play messages recorded in the radio's memory (voice in SSB/AM/FM, CW in CW). Button label: right-click → “Edit label…”. **STOP** stops the message and ends transmission.
+## Transmitting always stops on
+- withdrawing *Enable TX*,
+- disconnecting the radio or losing the connection,
+- quitting the program (also Ctrl+C in Terminal) – on a serial port the program sends a final receive command
+  (Yaesu `TX0`, Kenwood/Elecraft `RX`, Icom `1C 00 00`),
+- the **transmit time limit** (1, 3 or 5 min) – after it the program releases PTT by itself; PTT stays blocked until
+  you release the button or key.
 
-**TX0 is always sent:** on disconnect, when closing the window or the program (also Ctrl+C in Terminal), when consent is turned off, when the limit expires.
+## PTT
+- The **PTT** button in the TX panel – hold it to transmit.
+- **PTT key** (Configuration → *Program* → *Keyboard shortcuts*): space, ` or F1–F12, hold or toggle.
+  Space and ` type normally in text fields; the F keys always work.
+- Voice comes from the radio's microphone. The option *Send Mac audio to the radio over USB* (Audio) sends the Mac
+  microphone to the radio – then PTT works only once the audio is ready.
+- The **RX/TX** indicator shows the transmit state (Yaesu, Icom and Hamlib report it themselves, also with PTT from
+  the radio's microphone).
 
-**SSTV, CW and RTTY:** the length of an SSTV image and of CW and RTTY text is checked against the limit **before** sending; SSTV and RTTY stop when the radio stops transmitting, and withdrawing consent or disconnecting the radio stops them whichever tab is open. CW is keyed with the DTR/RTS line of the radio's second port – bypassing the CAT time watchdog – so STOP, withdrawing TX consent or disconnecting the radio releases the key immediately, whichever tab is open.
+## DTR and RTS lines
+In many radios and interfaces RTS or DTR keys the transmitter. That is why the program turns them **off** by default
+after opening the port. Turn them on in the radio profile only for CI-V interfaces powered from the port.
 
-Make your first transmit tests into a dummy load at low power, watching ALC and SWR.
-
----
-← [Filter, AGC and noise reduction](Filter-AGC-and-noise-reduction) · [Home](Home) · [RF scope and waterfall](RF-scope-and-waterfall) →
+## TX panel
+Set power and maximum power, tuner (on/off, **Tune** – the radio briefly transmits a carrier), SWR from the current
+or last transmission (orange from 2.0, red from 3.0).
